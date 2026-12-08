@@ -2,13 +2,18 @@
   "compilerOptions": {
     "rootDir": "./src",
     "outDir": "./dist",
+
     "module": "nodenext",
     "target": "es2020",
     "types": ["node"],
+    "typeRoots": ["./node_modules/@types", "../../node_modules/@types"],
+
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
+
     "exactOptionalPropertyTypes": true,
+
     "strict": true,
     "jsx": "react-jsx",
     "verbatimModuleSyntax": true,
@@ -16,7 +21,5 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true
-  },
-  "include": ["src/**/*"],
-  "exclude": ["src/migrate*.ts", "node_modules", "dist"]
+  }
 }
