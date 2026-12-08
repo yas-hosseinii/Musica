@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment files (رمزها و کلیدها)
+.env
+.env.*
+!.env.example
+
+# Build
+dist/
+build/
+coverage/
+.cache/
+
+# Logs
+*.log
+npm-debug.log*
+
+# System / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Old local uploads
+server/*/uploads/
+
+# Backup files
+*.save

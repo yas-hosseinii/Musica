@@ -1,0 +1,19 @@
+
+{
+  "name": "musica",
+  "private": true,
+  "workspaces": [
+    "client",
+    "server/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n CLIENT,USER,ADMIN,SONG -c cyan,green,yellow,magenta \"npm run dev --workspace=client\" \"npm run dev --workspace=user-service\" \"npm run dev --workspace=admin-service\" \"npm run dev --workspace=song-service\"",
+    "dev:client": "npm run dev --workspace=client",
+    "dev:user": "npm run dev --workspace=user-service",
+    "dev:admin": "npm run dev --workspace=admin-service",
+    "dev:song": "npm run dev --workspace=song-service"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
