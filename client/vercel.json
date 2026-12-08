@@ -1,3 +1,20 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "rewrites": [
+    {
+      "source": "/svc/user/:path*",
+      "destination": "https://musica-user-service.vercel.app/:path*"
+    },
+    {
+      "source": "/svc/admin/:path*",
+      "destination": "https://musica-admin-service.vercel.app/:path*"
+    },
+    {
+      "source": "/svc/music/:path*",
+      "destination": "https://musica-song-service.vercel.app/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
 }
